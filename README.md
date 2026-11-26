@@ -101,7 +101,7 @@ I focus primarily on programming in **Python** while exploring various computer 
 <td width="50%">
 
 ### 📱 **Android & Systems Exposure**
-> Studied Android application structures and development fundamentals, along with foundational programming in C++ and basic web pages.
+> Studied Android application structures and development fundamentals, along with foundational programming in C++,C and basic web pages.
 
 `Android (Theory/Basics)` `C++` `HTML/CSS/JS`
 
