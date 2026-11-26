@@ -9,7 +9,6 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/BridjetBabu?label=Followers&style=social)](https://github.com/BridjetBabu)
 [![Profile Views](https://komarev.com/ghpvc/?username=BridjetBabu&color=00d4ff&style=flat-square&label=PROFILE+VIEWS)](https://github.com/BridjetBabu)
 
 ---
